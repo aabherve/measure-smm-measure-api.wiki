@@ -1,6 +1,6 @@
 # SMM Measure API Documentation
 
-This documentation describe how to define an SMM Measure using the  SMMMeasureAPI 
+This documentation describe how to define an SMM Measure using the  SMMMeasureAPI.
 
 ### Measure Implementation
 * [Direct Measure](https://github.com/aabherve/measure-smm-measure-api/wiki/Direct-Measure)
