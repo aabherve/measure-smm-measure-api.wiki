@@ -1,4 +1,4 @@
-# SMM Measure API Documentation
+
 
 This documentation describe how to define an SMM Measure using the  SMMMeasureAPI.
 
