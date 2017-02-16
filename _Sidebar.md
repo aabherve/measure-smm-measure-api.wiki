@@ -1,6 +1,6 @@
 
 ### Measure Packaging
-* [SMM Measure Structure](https://github.com/aabherve/measure-smm-measure-api/wiki/Packaging-Structure)
+* [SMM Measure Structure](https://github.com/aabherve/measure-smm-measure-api/wiki/SMM-Measure-Structure)
 * [MetaData.xml](https://github.com/aabherve/measure-smm-measure-api/wiki/MetaData.xml)
 
 ### Measure Implementation
