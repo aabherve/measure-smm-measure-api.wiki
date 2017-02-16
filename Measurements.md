@@ -18,6 +18,7 @@ public interface IMeasurement {
 The api provide some predefined measurements which can be used on Measure implementation :
 
 * IntegerMeasurement : allow to manipulate numbers in measure implementation
+
 ---
 ```Java
         int value = 10;
