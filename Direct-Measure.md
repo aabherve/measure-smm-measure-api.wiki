@@ -7,15 +7,15 @@ To defined a Direct Measure, implement the IDirectMeasure interface. This interf
 ```Java
 public interface IDirectMeasure {
   public List<IMeasurement> getMeasurement() throws Exception;
-  public void setProperties(Map<String,String> properties);
-  public Map<String,String> getUpdatedProperties();
+  public Map<String,String> getProperties();
 }
 ```
 ---
 * getMeasurement() : Calculate and  Return a  liste of Measurement.
-* setProperties() : Use by the platform to communicate a list of properties to the measure implementation.
-* getUpdatedProperties() : Use by the measure implementation to update the property list.
+* getProperties() : Provide a way for the MeasurePlatform to communicate properties to DirectMeasure implementation.
 
+
+To implement a direct measure, please extend the **DirectMeasure **class.
 
 ### Direct Measure Example
 ```Java
