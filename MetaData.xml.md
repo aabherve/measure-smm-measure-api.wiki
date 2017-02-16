@@ -22,7 +22,7 @@ The MetaData.xml file  contains meta-datas related to the SMM Measure:
 |  |  |measureRef|Name of the required measure|
 |  |  |number| Default Number of instance of this input required|
 |  |  |expirationDelay|Filter old measurement|
-|references-role  |1||le of the imput in current Measurement. This role allow to identifyseveral instance of the same Measure in a DerivedMeasure.|
+|references-role  |1||Role of the imput in current Measurement. This role allow to identifyseveral instance of the same Measure in a DerivedMeasure.|
 ---
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
