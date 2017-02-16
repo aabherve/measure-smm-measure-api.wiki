@@ -7,7 +7,7 @@ A SMM Measure is a small and independent software component which allow to retri
 The Measure Platform allow to create measure instance form this SMM Measure. The creation of an instance allow the platform to execute the SMM Measure  with specified parameters and inputs.
 
 ### Measure Packaging
-* [SMM Measure Structure](https://github.com/aabherve/measure-smm-measure-api/wiki/Packaging-Structure)
+* [SMM Measure Structure](https://github.com/aabherve/measure-smm-measure-api/wiki/SMM-Measure-Structure)
 * [MetaData.xml](https://github.com/aabherve/measure-smm-measure-api/wiki/MetaData.xml)
 
 ### Measure Implementation
