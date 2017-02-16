@@ -8,7 +8,7 @@ The Measure Platform allow to create measure instance form this SMM Measure. The
 
 ### Measure Packaging
 * [SMM Measure Structure](https://github.com/aabherve/measure-smm-measure-api/wiki/SMM-Measure-Structure)
-* [MetaData.xml](https://github.com/aabherve/measure-smm-measure-api/wiki/MetaData.xml)
+* [MetaData.xml](https://github.com/aabherve/measure-smm-measure-api/wiki/Metadata-File)
 
 ### Measure Implementation
 * [Direct Measure](https://github.com/aabherve/measure-smm-measure-api/wiki/Direct-Measure)
